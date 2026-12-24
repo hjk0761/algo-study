@@ -11,3 +11,5 @@
 | 2026-12-14 | 2주차 4회차 | [25916](/hyunjiiikim/25916/solution.md) | 실버1  | 두 포인터          |
 | 2026-12-17 | 3주차 1회차 | [17264](/hyunjiiikim/17264/solution.md) | 실버4  | 구현               |
 | 2026-12-18 | 3주차 2회차 | [16401](/hyunjiiikim/16401/solution.md) | 실버2  | 이분 탐색          |
+| 2026-12-21 | 3주차 3회차 | [30702](/hyunjiiikim/30702/solution.md) | 골드5  | 깊이 우선 탐색     |
+| 2026-12-21 | 3주차 4회차 | [25215](/hyunjiiikim/25215/solution.md) | 골드5  | DP                 |
